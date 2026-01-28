@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1,Al Aoula
+https://stream-lb.livemedia.ma/alaoula/hls/stream_3/playlist.m3u8
+#EXTINF:-1,2M
+https://stream-lb.livemedia.ma/2m/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Medi 1 TV Maghreb
+https://stream-lb.livemedia.ma/medi1tv-maghreb/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Medi 1 TV Arabic
+https://stream-lb.livemedia.ma/medi1tv-arabic/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Arryadia
+https://stream-lb.livemedia.ma/arryadia/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Al Aoula TNT
+https://stream-lb.livemedia.ma/alaoula-tnt/hls/stream_1/playlist.m3u8
+#EXTINF:-1,2M TNT
+https://stream-lb.livemedia.ma/2m-tnt/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Arryadia TNT
+https://stream-lb.livemedia.ma/arryadia-tnt/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Arryadia HD 01
+https://stream-lb.livemedia.ma/arryadia-hd-01/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Arryadia HD 02
+https://stream-lb.livemedia.ma/arryadia-hd-02/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Arryadia HD 03
+https://stream-lb.livemedia.ma/arryadia-hd-03/hls/stream_0/playlist.m3u8
+#EXTINF:-1,M24 Maroc
+https://stream-lb.livemedia.ma/m24maroc/hls/stream_1/playlist.m3u8
+#EXTINF:-1,Laayoune TV
+https://stream-lb.livemedia.ma/laayounetv/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Almaghribia
+https://stream-lb.livemedia.ma/almaghribia/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Assadissa
+https://stream-lb.livemedia.ma/assadissa/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Aflam
+https://stream-lb.livemedia.ma/aflam/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Tamazight
+https://stream-lb.livemedia.ma/tamazight/hls/stream_0/playlist.m3u8
+#EXTINF:-1,Athaqafia
+https://stream-lb.livemedia.ma/athaqafia/hls/stream_0/playlist.m3u8
+#EXTINF:-1,TeleMaroc
+https://stream-lb.livemedia.ma/telemaroc/hls/stream_0/playlist.m3u8
